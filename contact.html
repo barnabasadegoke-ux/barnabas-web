@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <title>Contact | BARNEX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <div class="progress" id="progress"></div>
+    <header class="header">
+        <a class="logo" href="index.html">BARNEX<span>.</span></a>
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="work.html">Work</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme" id="themeToggle" type="button" aria-label="Toggle theme">☼</button>
+            <button class="hamb" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+        </div>
+        <nav class="mobile" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="work.html">Work</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+
+        <section class="inner wrap contact-layout">
+            <div class="reveal">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1 class="page-title">Let's start a<br><em>conversation.</em></h1>
+                <p class="lead">Have a question, idea or project to discuss? Send me a message.</p>
+                <p class="muted">Fill in the form and your email application will open with the message prepared.</p>
+            </div>
+            <form id="contactForm" class="contact-form reveal">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+                <button class="button primary" type="submit">Prepare email ↗</button>
+                <p id="formNote" class="form-note" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+    <footer class="footer wrap">
+        <a class="logo" href="index.html">BARNEX<span>.</span></a>
+        <p>Designed and built with care.</p>
+        <p>© <span id="year"></span> BARNEX</p>
+        <a href="#top" class="back-top">Back to top ↑</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
